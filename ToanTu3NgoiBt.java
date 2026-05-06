@@ -15,9 +15,9 @@ import java.util.Scanner;
 
 public class ToanTu3NgoiBt {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);    
+        Scanner sc = new Scanner(System.in);    
         System.out.print("Nhap diem trung binh: ");
-        double diemTrungBinh = scanner.nextDouble();
+        double diemTrungBinh = sc.nextDouble();
         String ketQua = (diemTrungBinh >= 8) ? "gioi" : ((diemTrungBinh >= 6.5) ? "kha" : ((diemTrungBinh >= 5) ? "trung binh" : "yeu"));
         System.out.println("Ket qua: " + ketQua);
     }
